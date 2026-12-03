@@ -7,7 +7,6 @@ cmake:
   fedora:
     f45: 4.3.0
     f44: 4.3.0
-    f43: 3.31.11
   ubuntu:
     stonking: 4.3.4
     resolute: 4.2.3
@@ -26,7 +25,6 @@ curl:
   fedora:
     f45: 8.21.0
     f44: 8.18.0
-    f43: 8.15.0
   ubuntu:
     stonking: 8.20.0
     resolute: 8.18.0
@@ -45,7 +43,6 @@ dbus:
   fedora:
     f45: 1.16.4
     f44: 1.16.4
-    f43: 1.16.2
   ubuntu:
     stonking: 1.16.2
     resolute: 1.16.2
@@ -62,7 +59,6 @@ gcc:
   fedora:
     f45: 16.2.1
     f44: 16.0.1
-    f43: 15.3.1
   ubuntu:
     stonking: 15.2.0
     resolute: 15.2.0
@@ -81,7 +77,6 @@ gtest:
   fedora:
     f45: 1.17.0
     f44: 1.17.0
-    f43: 1.15.2
   ubuntu:
     stonking: 1.18.0
     resolute: 1.17.0
@@ -96,9 +91,8 @@ linux:
     trixie: 6.12.117
     bookworm: 6.1.176
   fedora:
-    f45: 7.2.11
+    f45: 7.3.7
     f44: 7.3.7
-    f43: 7.3.7
   ubuntu:
     stonking: 7.3.0
     resolute: 7.0.0
@@ -117,7 +111,6 @@ openssl:
   fedora:
     f45: 4.0.3
     f44: 3.5.9
-    f43: 3.5.9
   ubuntu:
     stonking: 4.0.3
     resolute: 3.5.5
@@ -136,7 +129,6 @@ protobuf:
   fedora:
     f45: 33.5
     f44: 3.19.6
-    f43: 3.19.6
   ubuntu:
     stonking: 3.21.12
     resolute: 3.21.12
