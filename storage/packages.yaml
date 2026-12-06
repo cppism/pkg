@@ -86,12 +86,12 @@ gtest:
     bionic: 1.8.0
 linux:
   arch:
-    x86_64: 7.3.6
+    x86_64: 7.3.7
   debian:
     trixie: 6.12.117
     bookworm: 6.1.176
   fedora:
-    f45: 7.3.7
+    f45: 7.2.11
     f44: 7.3.7
   ubuntu:
     stonking: 7.3.0
