@@ -36,7 +36,7 @@ curl:
     trusty: 7.35.0
 dbus:
   arch:
-    x86_64: 1.16.4
+    x86_64: 1.16.6
   debian:
     trixie: 1.16.2
     bookworm: 1.14.10
