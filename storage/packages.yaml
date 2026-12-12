@@ -109,7 +109,7 @@ openssl:
     trixie: 3.5.9
     bookworm: 3.0.20
   fedora:
-    f45: 4.0.3
+    f45: 4.0.4
     f44: 3.5.9
   ubuntu:
     stonking: 4.0.3
