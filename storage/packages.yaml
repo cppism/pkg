@@ -92,7 +92,7 @@ linux:
     bookworm: 6.1.176
   fedora:
     f45: 7.2.11
-    f44: 7.3.8
+    f44: 7.3.9
   ubuntu:
     stonking: 7.3.0
     resolute: 7.0.0
