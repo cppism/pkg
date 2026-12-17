@@ -86,7 +86,7 @@ gtest:
     bionic: 1.8.0
 linux:
   arch:
-    x86_64: 7.3.8
+    x86_64: 7.3.9
   debian:
     trixie: 6.12.117
     bookworm: 6.1.176
